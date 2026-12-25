@@ -1,0 +1,7 @@
+timestamp_utc,artifact,description,mitre_attack
+2021-11-24 18:18:48,NTUSER.DAT (RecentDocs),File ChangeLog.txt accessed by user THM-4n6,T1083
+2021-11-24 18:27:02,SYSTEM (USBSTOR Properties 0066),USB3.0 External_Device last connected,T1052
+2021-11-24 18:40:06,SYSTEM (USBSTOR Properties 0066),Kingston DataTraveler 2.0 USB device (friendly name USB) last connected,T1052
+2021-11-30 10:56:19,NTUSER.DAT (RecentDocs / Notepad),File opened via notepad.exe from C:\Program Files\Amazon\Ec2ConfigService\Settings,T1005
+2021-12-01 13:00:34,NTUSER.DAT (UserAssist / ShellBags),EZtools directory/tool opened on host THM-4N6,T1059
+2021-12-01 13:06:47,NTUSER.DAT (ShellBags),My Computer last interacted with on host THM-4N6,T1082
