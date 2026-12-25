@@ -1,0 +1,8 @@
+timestamp_utc,artifact,description,mitre_attack
+2019-03-02 16:04:49,Security Event Log (Event ID 4672),Special privileges assigned to new logon during compromise window,T1078
+2019-03-02 16:37:00,Filesystem (C:\TMP\),Staging directory populated with mim.exe p.exe nc.ps1 WMIbackdoor.ps1 schtasks-backdoor.ps1,T1059
+2019-03-02 16:40:00,Registry (HKLM\Software\Microsoft\Windows\CurrentVersion\Run\UpdateSvc),Persistence established executing C:\TMP\p.exe -s \\10.34.2.3 'net user' > C:\TMP\o2.txt,T1547.001
+2019-03-02 16:42:00,Scheduled Task (Clean file system),Daily persistence task executing C:\TMP\nc.ps1 listening on local port 1348,T1053.005
+2019-03-02 16:44:00,IIS Webroot (C:\inetpub\wwwroot\),Webshells b.jsp and tests.jsp uploaded alongside shell.gif,T1505.003
+2019-03-02 16:45:00,Windows Firewall (wf.msc),Inbound rule Allow outside connections for development opened on TCP 1337,T1562.004
+2019-03-02 16:46:00,Hosts File (C:\Windows\System32\drivers\etc\hosts),DNS poisoning redirecting google.com and www.google.com to 76.32.97.132,T1565.001
