@@ -1,0 +1,14 @@
+{
+  "case": "Case 01 - TryHackMe Investigating Windows",
+  "iocs": [
+    "10.34.2.3",
+    "76.32.97.132",
+    "mim.exe",
+    "nc.ps1",
+    "b.jsp",
+    "tests.jsp",
+    "1337",
+    "1348",
+    "google.com"
+  ]
+}
